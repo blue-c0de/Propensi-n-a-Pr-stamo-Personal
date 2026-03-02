@@ -477,3 +477,82 @@ details[open] summary {
     from { opacity: 0; transform: translateY(40px); }
     to { opacity: 1; transform: translateY(0); }
   }
+/* =======================
+ RESPONSIVE NAVBAR
+======================= */
+
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .nav-right ul {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: #003d1f;
+        flex-direction: column;
+        width: 200px;
+        padding: 20px;
+        display: none;
+    }
+
+    .nav-right ul.show {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+}
+
+/* =======================
+   MOBILE TYPOGRAPHY
+======================= */
+
+@media (max-width: 768px) {
+
+    .hero-content h2 {
+        font-size: 24px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    .final-hero h2 {
+        font-size: 28px;
+    }
+
+    .final-hero p.lead {
+        font-size: 16px;
+    }
+
+    .final-card {
+        padding: 25px;
+    }
+
+    .card {
+        padding: 1rem;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}

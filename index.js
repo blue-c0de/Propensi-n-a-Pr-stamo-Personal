@@ -102,3 +102,9 @@ function mostrarMenos3() {
     btnMenos.style.display = "none";
   }
 }
+
+window.toggleMenu = function toggleMenu() {
+  const menu = document.querySelector(".nav-right ul");
+  if (!menu) return;
+  menu.classList.toggle("show");
+};
